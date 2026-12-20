@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%">
+  <defs>
+    <filter id="blurBig" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+    <filter id="blurSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+    <linearGradient id="hotText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E56" />
+      <stop offset="48%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#FFD600" />
+    </linearGradient>
+    <linearGradient id="blobGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF007A" />
+      <stop offset="100%" stop-color="#FF6B00" />
+    </linearGradient>
+    <linearGradient id="blobGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7000FF" />
+      <stop offset="100%" stop-color="#FF1E56" />
+    </linearGradient>
+    <linearGradient id="blobGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5500" />
+      <stop offset="100%" stop-color="#FFCC00" />
+    </linearGradient>
+  </defs>
+  <style>
+    .g { font-family: "Helvetica Neue", "SF Pro Display", "Inter", Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="620" rx="30" fill="#0A0410" />
+
+  <g filter="url(#blurBig)" opacity="0.88">
+    <g transform="translate(260, 260)">
+      <path fill="url(#blobGrad1)">
+        <animate attributeName="d" dur="10s" repeatCount="indefinite"
+          values="M 0,-190 C 120,-210 230,-110 205,20 C 185,145 95,220 -25,195 C -155,170 -225,80 -195,-45 C -165,-165 -110,-175 0,-190 Z;
+                  M 35,-215 C 165,-165 200,-65 235,45 C 255,155 75,185 -60,215 C -195,235 -180,55 -220,-65 C -250,-175 -85,-245 35,-215 Z;
+                  M -35,-170 C 90,-225 240,-145 180,-10 C 130,120 140,230 15,185 C -120,140 -245,105 -185,-25 C -130,-140 -130,-130 -35,-170 Z;
+                  M 0,-190 C 120,-210 230,-110 205,20 C 185,145 95,220 -25,195 C -155,170 -225,80 -195,-45 C -165,-165 -110,-175 0,-190 Z" />
+      </path>
+    </g>
+
+    <g transform="translate(920, 320)">
+      <path fill="url(#blobGrad2)">
+        <animate attributeName="d" dur="12s" repeatCount="indefinite"
+          values="M -20,-210 C 115,-230 245,-120 215,15 C 185,155 110,240 -35,205 C -175,175 -245,75 -210,-55 C -175,-185 -135,-195 -20,-210 Z;
+                  M 40,-185 C 175,-145 225,-35 190,85 C 155,205 35,215 -90,185 C -215,155 -215,25 -175,-85 C -135,-195 -85,-225 40,-185 Z;
+                  M -45,-225 C 80,-205 195,-165 230,-30 C 265,105 135,225 -10,225 C -155,225 -235,95 -205,-40 C -175,-175 -155,-240 -45,-225 Z;
+                  M -20,-210 C 115,-230 245,-120 215,15 C 185,155 110,240 -35,205 C -175,175 -245,75 -210,-55 C -175,-185 -135,-195 -20,-210 Z" />
+      </path>
+    </g>
+
+    <g transform="translate(610, 480)">
+      <path fill="url(#blobGrad3)">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="M 0,-130 C 120,-150 230,-75 215,25 C 195,125 90,155 -30,145 C -155,135 -230,65 -205,-35 C -180,-135 -115,-115 0,-130 Z;
+                  M 30,-155 C 160,-125 205,-25 230,55 C 245,145 65,165 -65,160 C -195,155 -200,45 -220,-55 C -235,-145 -90,-180 30,-155 Z;
+                  M 0,-130 C 120,-150 230,-75 215,25 C 195,125 90,155 -30,145 C -155,135 -230,65 -205,-35 C -180,-135 -115,-115 0,-130 Z" />
+      </path>
+    </g>
+  </g>
+
+  <g filter="url(#blurSoft)" opacity="0.5">
+    <g transform="translate(960, 150)">
+      <path fill="#FF0080">
+        <animate attributeName="d" dur="8s" repeatCount="indefinite"
+          values="M 0,-95 C 65,-105 115,-55 100,10 C 85,75 45,110 -20,95 C -85,80 -115,35 -100,-25 C -85,-85 -55,-85 0,-95 Z;
+                  M 20,-105 C 85,-75 110,-15 95,45 C 80,105 15,105 -45,95 C -105,85 -110,15 -90,-45 C -70,-105 -40,-130 20,-105 Z;
+                  M 0,-95 C 65,-105 115,-55 100,10 C 85,75 45,110 -20,95 C -85,80 -115,35 -100,-25 C -85,-85 -55,-85 0,-95 Z" />
+      </path>
+    </g>
+  </g>
+
+  <rect x="44" y="34" width="1112" height="56" rx="28" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16" />
+  <circle cx="72" cy="62" r="7" fill="url(#hotText)" />
+  <text x="90" y="69" class="g" font-size="20" font-weight="800" letter-spacing="-0.8" fill="#FFFFFF">iciiwhite</text>
+
+  <text x="480" y="67" class="g" font-size="14" font-weight="500" fill="#FFFFFF" fill-opacity="0.78">Multiplatform</text>
+  <text x="615" y="67" class="g" font-size="14" font-weight="500" fill="#FFFFFF" fill-opacity="0.78">18 Databases</text>
+  <text x="748" y="67" class="g" font-size="14" font-weight="500" fill="#FFFFFF" fill-opacity="0.78">Selected Works</text>
+  <text x="892" y="67" class="g" font-size="14" font-weight="500" fill="#FFFFFF" fill-opacity="0.78">21h Rhythm</text>
+
+  <rect x="996" y="42" width="150" height="40" rx="20" fill="url(#hotText)" />
+  <text x="1071" y="67" text-anchor="middle" class="g" font-size="13" font-weight="800" letter-spacing="0.2" fill="#0A0410">FLINCH TOP 25 · #17</text>
+
+  <rect x="64" y="138" width="445" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18" />
+  <text x="286" y="162" text-anchor="middle" class="g" font-size="14" font-weight="600" letter-spacing="0.2" fill="#FFD6E8">Kampala  ·  Golden Apple Tech  ·  开发下一代软件</text>
+
+  <text x="60" y="294" class="g" font-size="112" font-weight="800" letter-spacing="-5" fill="#FFFFFF">I build across</text>
+  <text x="60" y="404" class="g" font-size="112" font-weight="800" letter-spacing="-5" fill="url(#hotText)">every platform.</text>
+
+  <text x="64" y="468" class="g" font-size="25" font-weight="300" letter-spacing="-0.3" fill="#FFFFFF" fill-opacity="0.88">Kotlin Multiplatform architect, 18-engine SQL native, and 21-hour daily builder.</text>
+
+  <rect x="64" y="518" width="236" height="58" rx="29" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="92" y="553" class="g" font-size="17" font-weight="700" fill="#FFFFFF">21 hrs / day</text>
+  <text x="206" y="553" class="g" font-size="15" font-weight="400" fill="#FFB3D1">3h sleep</text>
+
+  <rect x="318" y="518" width="420" height="58" rx="29" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="528" y="553" text-anchor="middle" class="g" font-size="16" font-weight="600" fill="#FFFFFF">KMP  ·  18 SQL  ·  PHP  ·  JS  ·  CSS  ·  C#  ·  C++  ·  PY  ·  ERL</text>
+
+  <rect x="942" y="518" width="194" height="58" rx="29" fill="#FFFFFF" />
+  <text x="1039" y="553" text-anchor="middle" class="g" font-size="16" font-weight="800" fill="#0A0410">Explore Works</text>
+</svg>
