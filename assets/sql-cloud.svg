@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="100%" height="100%">
+  <defs>
+    <filter id="glowSQL" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="55" />
+    </filter>
+    <linearGradient id="sqlTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF0080" />
+      <stop offset="50%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#FFE600" />
+    </linearGradient>
+    <linearGradient id="pillHot1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E56" />
+      <stop offset="100%" stop-color="#FF6B00" />
+    </linearGradient>
+    <linearGradient id="pillHot2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9D00FF" />
+      <stop offset="100%" stop-color="#FF0099" />
+    </linearGradient>
+  </defs>
+  <style>
+    .g { font-family: "Helvetica Neue", "SF Pro Display", "Inter", Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="470" rx="30" fill="#0B0412" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <g filter="url(#glowSQL)" opacity="0.72">
+    <g transform="translate(360, 290)">
+      <path fill="#FF007A">
+        <animate attributeName="d" dur="12s" repeatCount="indefinite"
+          values="M 0,-160 C 145,-175 265,-85 235,30 C 205,145 95,195 -40,165 C -175,135 -255,55 -215,-50 C -175,-155 -125,-145 0,-160 Z;
+                  M 45,-175 C 195,-135 245,-35 265,65 C 280,165 65,180 -80,190 C -225,200 -215,35 -240,-60 C -265,-155 -95,-205 45,-175 Z;
+                  M 0,-160 C 145,-175 265,-85 235,30 C 205,145 95,195 -40,165 C -175,135 -255,55 -215,-50 C -175,-155 -125,-145 0,-160 Z" />
+      </path>
+    </g>
+    <g transform="translate(860, 240)">
+      <path fill="#FF6B00">
+        <animate attributeName="d" dur="10s" repeatCount="indefinite"
+          values="M -25,-150 C 110,-165 225,-75 195,35 C 165,145 75,185 -50,155 C -175,125 -225,45 -190,-50 C -155,-145 -140,-135 -25,-150 Z;
+                  M 30,-165 C 165,-125 205,-15 185,75 C 165,165 25,175 -100,155 C -225,135 -205,15 -170,-75 C -135,-165 -90,-195 30,-165 Z;
+                  M -25,-150 C 110,-165 225,-75 195,35 C 165,145 75,185 -50,155 C -175,125 -225,45 -190,-50 C -155,-145 -140,-135 -25,-150 Z" />
+      </path>
+    </g>
+  </g>
+
+  <text x="64" y="84" class="g" font-size="16" font-weight="700" letter-spacing="1.2" fill="url(#sqlTitle)">ALL EIGHTEEN SQL ENGINES</text>
+  <text x="64" y="144" class="g" font-size="60" font-weight="800" letter-spacing="-2.8" fill="#FFFFFF">Every query dialect I speak.</text>
+  <text x="64" y="182" class="g" font-size="21" font-weight="300" fill="#FFFFFF" fill-opacity="0.82">From embedded edge storage to distributed cloud warehouses and enterprise mainframes.</text>
+
+  <rect x="64" y="218" width="118" height="52" rx="26" fill="url(#pillHot1)" />
+  <text x="123" y="250" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">MySQL</text>
+
+  <rect x="196" y="218" width="160" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="276" y="250" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">PostgreSQL</text>
+
+  <rect x="370" y="218" width="112" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="426" y="250" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">SQLite</text>
+
+  <rect x="496" y="218" width="248" height="52" rx="26" fill="#FFFFFF" />
+  <text x="620" y="250" text-anchor="middle" class="g" font-size="17" font-weight="800" fill="#0B0412">Microsoft SQL Server</text>
+
+  <rect x="758" y="218" width="198" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="857" y="250" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Oracle Database</text>
+
+  <rect x="970" y="218" width="136" height="52" rx="26" fill="url(#pillHot2)" />
+  <text x="1038" y="250" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">MariaDB</text>
+
+  <rect x="50" y="286" width="128" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="114" y="318" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">IBM Db2</text>
+
+  <rect x="192" y="286" width="210" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="297" y="318" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Amazon Redshift</text>
+
+  <rect x="416" y="286" width="206" height="52" rx="26" fill="url(#pillHot1)" />
+  <text x="519" y="318" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Google BigQuery</text>
+
+  <rect x="636" y="286" width="150" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="711" y="318" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Snowflake</text>
+
+  <rect x="800" y="286" width="178" height="52" rx="26" fill="#FFFFFF" />
+  <text x="889" y="318" text-anchor="middle" class="g" font-size="17" font-weight="800" fill="#0B0412">CockroachDB</text>
+
+  <rect x="992" y="286" width="150" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="1067" y="318" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">SAP HANA</text>
+
+  <rect x="118" y="354" width="132" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="184" y="386" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Firebird</text>
+
+  <rect x="266" y="354" width="132" height="52" rx="26" fill="url(#pillHot2)" />
+  <text x="332" y="386" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">DuckDB</text>
+
+  <rect x="414" y="354" width="144" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="486" y="386" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Teradata</text>
+
+  <rect x="574" y="354" width="164" height="52" rx="26" fill="#FFFFFF" />
+  <text x="656" y="386" text-anchor="middle" class="g" font-size="17" font-weight="800" fill="#0B0412">ClickHouse</text>
+
+  <rect x="754" y="354" width="164" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.25" />
+  <text x="836" y="386" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Sybase ASE</text>
+
+  <rect x="934" y="354" width="140" height="52" rx="26" fill="url(#pillHot1)" />
+  <text x="1004" y="386" text-anchor="middle" class="g" font-size="17" font-weight="700" fill="#FFFFFF">Informix</text>
+</svg>
