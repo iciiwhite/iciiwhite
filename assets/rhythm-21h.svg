@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <filter id="glowR" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48" />
+    </filter>
+    <linearGradient id="hotNum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD600" />
+      <stop offset="45%" stop-color="#FF5500" />
+      <stop offset="100%" stop-color="#FF007A" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF007A" />
+      <stop offset="50%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#7000FF" />
+    </linearGradient>
+  </defs>
+  <style>
+    .g { font-family: "Helvetica Neue", "SF Pro Display", "Inter", Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="360" rx="30" fill="#110519" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <g filter="url(#glowR)" opacity="0.72">
+    <g transform="translate(220, 190)">
+      <path fill="url(#waveGrad)">
+        <animate attributeName="d" dur="11s" repeatCount="indefinite"
+          values="M 0,-150 C 130,-165 250,-85 220,25 C 190,135 80,175 -45,155 C -175,135 -235,55 -195,-45 C -155,-145 -115,-135 0,-150 Z;
+                  M 40,-165 C 175,-125 225,-25 245,65 C 265,155 55,165 -85,175 C -215,185 -195,25 -225,-65 C -250,-155 -85,-195 40,-165 Z;
+                  M 0,-150 C 130,-165 250,-85 220,25 C 190,135 80,175 -45,155 C -175,135 -235,55 -195,-45 C -155,-145 -115,-135 0,-150 Z" />
+      </path>
+    </g>
+    <g transform="translate(990, 160)">
+      <path fill="#FF1E56">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="M 0,-120 C 95,-135 165,-65 145,20 C 125,105 55,145 -25,125 C -105,105 -155,45 -135,-30 C -115,-105 -85,-105 0,-120 Z;
+                  M -30,-135 C 75,-155 185,-85 155,10 C 125,105 95,155 -10,145 C -115,135 -165,65 -140,-20 C -115,-105 -115,-115 -30,-135 Z;
+                  M 0,-120 C 95,-135 165,-65 145,20 C 125,105 55,145 -25,125 C -105,105 -155,45 -135,-30 C -115,-105 -85,-105 0,-120 Z" />
+      </path>
+    </g>
+  </g>
+
+  <text x="68" y="232" class="g" font-size="188" font-weight="900" letter-spacing="-10" fill="url(#hotNum)">21</text>
+  <text x="278" y="164" class="g" font-size="40" font-weight="800" letter-spacing="-1.5" fill="#FFFFFF">hours</text>
+  <text x="278" y="208" class="g" font-size="40" font-weight="300" letter-spacing="-1" fill="#FFD6E8">every single day.</text>
+
+  <rect x="68" y="268" width="380" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18" />
+  <text x="258" y="295" text-anchor="middle" class="g" font-size="15" font-weight="600" fill="#FFFFFF">87.5% awake at the keyboard  ·  3 hours off</text>
+
+  <text x="640" y="128" class="g" font-size="30" font-weight="700" letter-spacing="-1" fill="#FFFFFF">Obsession as a design language.</text>
+  <text x="640" y="176" class="g" font-size="20" font-weight="300" fill="#FFFFFF" fill-opacity="0.84">I live inside the machine—shipping cross-platform</text>
+  <text x="640" y="206" class="g" font-size="20" font-weight="300" fill="#FFFFFF" fill-opacity="0.84">mobile and desktop apps in Kotlin Multiplatform,</text>
+  <text x="640" y="236" class="g" font-size="20" font-weight="300" fill="#FFFFFF" fill-opacity="0.84">tuning queries across eighteen SQL engines, and</text>
+  <text x="640" y="266" class="g" font-size="20" font-weight="300" fill="#FFFFFF" fill-opacity="0.84">designing interfaces that refuse to look ordinary.</text>
+
+  <text x="640" y="312" class="g" font-size="15" font-weight="700" fill="#FFB800">Kampala, Uganda  ·  @BeduSec  ·  Flinch Rank #17</text>
+</svg>
