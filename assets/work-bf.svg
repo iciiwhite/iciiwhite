@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gBf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190826" />
+      <stop offset="100%" stop-color="#4A0072" />
+    </linearGradient>
+  </defs>
+  <style>
+    .g { font-family: "Helvetica Neue", "SF Pro Display", "Inter", Arial, sans-serif; }
+  </style>
+  <rect width="580" height="250" rx="26" fill="url(#gBf)" stroke="#FF0099" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="520" cy="210" r="120" fill="#FF0099" fill-opacity="0.22" />
+  <rect x="34" y="30" width="194" height="32" rx="16" fill="#FF0099" fill-opacity="0.24" />
+  <text x="131" y="51" text-anchor="middle" class="g" font-size="13" font-weight="700" fill="#FFD6E8">Compiler · WebAssembly</text>
+  <text x="34" y="128" class="g" font-size="42" font-weight="900" letter-spacing="-1.8" fill="#FFFFFF">brainf-ck-compiler</text>
+  <text x="34" y="168" class="g" font-size="18" font-weight="400" fill="#FFFFFF" fill-opacity="0.88">Minimalist esoteric Brainf*ck compiler targeting</text>
+  <text x="34" y="194" class="g" font-size="18" font-weight="400" fill="#FFFFFF" fill-opacity="0.88">raw WebAssembly binary modules.</text>
+  <text x="542" y="218" text-anchor="end" class="g" font-size="22" font-weight="800" fill="#FF85B3">-&gt;</text>
+</svg>
